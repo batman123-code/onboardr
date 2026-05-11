@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "onboardr",
+      "runtimeExecutable": "/usr/local/bin/npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "/Users/ayushsamantasarkar/Documents/vscode/onboardr",
+      "port": 3000
+    }
+  ]
+}
